@@ -10,7 +10,7 @@ body {
   /* Titles and every heading level use the note font; the UI keeps the interface font */
   --inline-title-font: var(--font-text);
   --inline-title-size: 1.8em;
-  --inline-title-weight: 600;
+  --inline-title-weight: 700;
   --h1-font: var(--font-text);
   --h2-font: var(--font-text);
   --h3-font: var(--font-text);
@@ -26,8 +26,12 @@ body {
   --h5-size: 1.1em;
   --h6-size: 1em;
 
+  --h1-weight: 700;
+  --h2-weight: 700;
+  --h3-weight: 600;
   --h4-weight: 600;
   --h5-weight: 600;
+  --h6-weight: 600;
 
   --bold-weight: 700;
   --line-height-normal: 1.65;
